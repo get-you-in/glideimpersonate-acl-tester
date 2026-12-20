@@ -1,0 +1,6 @@
+{
+    "scope": "x_2090076_glideim1",
+    "scopeId": "b92e1f8db33c41fd87eb08aa8565f4c5",
+    "name": "GlideImpersonate",
+    "tsconfigPath": "./src/server/tsconfig.json"
+}

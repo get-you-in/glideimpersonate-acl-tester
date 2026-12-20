@@ -1,0 +1,20 @@
+{
+    "name": "x-2090076-glideim1",
+    "version": "1.0.0",
+    "description": "ACL Matrix: automated ACL testing with GlideImpersonate, with guard rails against its traps.",
+    "license": "MIT",
+    "imports": {
+        "#now:*": "./@types/servicenow/fluent/*/index.js"
+    },
+    "scripts": {
+        "build": "now-sdk build",
+        "deploy": "now-sdk install",
+        "transform": "now-sdk transform",
+        "types": "now-sdk dependencies"
+    },
+    "devDependencies": {
+        "@servicenow/sdk": "4.15.0",
+        "@servicenow/glide": "27.0.5",
+        "typescript": "5.5.4"
+    }
+}
